@@ -1,1 +1,1 @@
-ghcr.io/zseven-w/openpencil-full:latest
+paddle:3.0.0-gpu-cuda11.8-cudnn8.9-trt8.6
